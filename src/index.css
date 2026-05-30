@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Geist", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom metallic gold tone and digital noir surfaces */
+  --color-gold: #D4AF37;
+  --color-gold-bright: #F2CA50;
+  --color-gold-muted: #4D4221;
+  --color-gold-glow: rgba(212, 175, 55, 0.15);
+  
+  --color-noir-obsidian: #0A0A0A;
+  --color-noir-card: #161616;
+  --color-noir-border: #242424;
+  --color-noir-elevated: #2C2C2C;
+  --color-noir-gray: #C8C6C5;
+  --color-noir-darkgray: #474746;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-noir-obsidian);
+    color: var(--color-noir-gray);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Custom cinematic overlay animations / glassmorphic effects */
+.custom-glass {
+  background: rgba(22, 22, 22, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.gold-glow-hover {
+  transition: all 0.3s ease;
+}
+.gold-glow-hover:hover {
+  border-color: #D4AF37;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+}
+
+/* Custom retro/futuristic cyber grid */
+.cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+}
+

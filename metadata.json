@@ -1,0 +1,6 @@
+{
+  "name": "Aurelian Noir Console",
+  "description": "Secure boutique high-stakes security cockpit, physical luxury custody ledger, and quantum developer vault designed with minimalist gold-gilded digital noir aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
